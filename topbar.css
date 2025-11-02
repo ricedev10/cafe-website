@@ -3,10 +3,37 @@
 	background-color: gray;
 
 	display: flex;
-	flex-flow: row nowrap;
 	justify-content: flex-start;
 	align-items: center;
-	padding: 8px;
+
+	position: sticky;
+	top: 0px;
+}
+
+#topbar > * {
+	flex: 1 1;
+}
+
+#topbar > .left-links {
+	display: flex;
+	gap: 32px;
+	padding-left: 32px;
+}
+#topbar > .center {
+	display: flex;
+	justify-content: center;
+}
+#topbar > .right-links {
+	display: flex;
+	justify-content: flex-end;
+	padding-right: 32px;
+}
+
+#topbar > button {
+	font-size: 32px;
+}
+#topbar > .last-button {
+	margin-left: auto;
 }
 
 #menu-button {
