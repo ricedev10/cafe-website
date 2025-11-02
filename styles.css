@@ -1,0 +1,21 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: white;
+}
+
+body > .container {
+	display: flex;
+}
+
+.video-container {
+	height: 200px;
+	width: 300px;
+
+	background-color: goldenrod;
+	border-style: solid;
+}
