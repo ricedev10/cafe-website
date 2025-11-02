@@ -4,10 +4,12 @@
 
 	display: flex;
 	flex-flow: row nowrap;
+	justify-content: flex-start;
+	align-items: center;
+	padding: 8px;
 }
 
-#menu-button,
-.material-symbols-outlined {
-	height: 64px;
-	width: 64px;
+#menu-button {
+	height: 48px;
+	width: 48px;
 }
