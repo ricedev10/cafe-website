@@ -20,6 +20,8 @@
 	gap: 32px;
 	padding-left: 32px;
 	font-size: 24px;
+
+	list-style: none;
 }
 
 #topbar > .center {
@@ -45,7 +47,36 @@
 	margin-left: auto;
 }
 
-#menu-button {
-	height: 48px;
-	width: 48px;
+#topbar a {
+	text-decoration: none;
+	color: black;
+	position: relative;
+}
+
+.topbar-link::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	bottom: 0; /* position under text */
+	width: 0;
+	height: 2px;
+	background-color: #000;
+	transition: width 0.3s ease;
+}
+.topbar-link:hover::after {
+	width: 100%;
+}
+
+.topbar-center-link::after {
+	content: "";
+	position: absolute;
+	left: 0.5;
+	bottom: 0;
+	width: 0;
+	height: 2px;
+	background-color: #000;
+	transition: width 0.3s ease;
+}
+.topbar-center-link:hover::after {
+	width: 100%;
 }
